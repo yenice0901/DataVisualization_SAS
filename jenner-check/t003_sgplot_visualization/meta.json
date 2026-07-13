@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_sgplot_visualization",
+  "source_file": "DataVisualizationAssignment.sas",
+  "source_blob_sha": "065ff29b320380773aea7e2264c82ae8b3689d4d",
+  "source_commit": "6abb6856ba116833b093a7c9a88acbbb64e791f7",
+  "notes": "The H1 visualization block from the Data Visualization section of the script: PROC FORMAT (3 of the 9 named formats, matching the variables used here) plus the three PROC SGPLOT charts for hypothesis H1 (clustered VBAR, stacked VBAR, VBOX), run unmodified. The mock numeric_cleaned_data rows are real, already-anonymized, purely numeric values sampled directly from the repo's own cleaned_HBP_responses.csv, narrowed to the five columns this block reads."
+}

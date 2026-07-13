@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_eda_stats",
+  "source_file": "DataVisualizationAssignment.sas",
+  "source_blob_sha": "065ff29b320380773aea7e2264c82ae8b3689d4d",
+  "source_commit": "6abb6856ba116833b093a7c9a88acbbb64e791f7",
+  "notes": "The Exploratory Data Analysis section of the script (PROC MEANS, PROC CORR, and the PROC FREQ/CHISQ blocks for hypotheses H1 and H3), run unmodified against a small numeric_cleaned_data mock. The mock rows are real, already-anonymized, purely numeric values sampled directly from the repo's own cleaned_HBP_responses.csv (the script's own PROC EXPORT output), narrowed to the columns this section reads. One heavier 6x3 FREQ crosstab (part of the H2 test) was left out of this bundle only because the API's total-output budget for a single run is small relative to how many ODS mosaic plots + chi-square tables that particular crosstab produces on top of everything else in this section -- the same technique (FREQ/CHISQ two-way tables) is already exercised by the H1 and H3 blocks that are included."
+}
