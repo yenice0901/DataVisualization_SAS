@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_anova_hypothesis_test",
+  "source_file": "DataVisualizationAssignment.sas",
+  "source_blob_sha": "065ff29b320380773aea7e2264c82ae8b3689d4d",
+  "source_commit": "6abb6856ba116833b093a7c9a88acbbb64e791f7",
+  "notes": "The H1 hypothesis-testing block: the transformed_data derivation (Price_Sensitivity_Score as a sum of four Likert items, plus a trusted-brand categorical built from six binary flags) and the one-way PROC ANOVA with Tukey post-hoc means comparison, run unmodified. The mock numeric_cleaned_data rows are real, already-anonymized, purely numeric values sampled directly from the repo's own cleaned_HBP_responses.csv, narrowed to the ten columns this block reads."
+}

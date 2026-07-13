@@ -1,0 +1,57 @@
+
+Dependent Variable: Price_Sensitivity_Score
+
+Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+--------------------------------------------------------------------------------
+S4_trusted_Brand         4          9.5125          2.3781       0.34     0.8435
+Error                   15        103.4375          6.8958          .          .
+Corrected Total         19        112.9500                          .          .
+
+R-Square: 0.0842  Root MSE: 2.6260  Mean: 15.5500
+
+
+Tukey's Studentized Range (HSD) Test for Price_Sensitivity_Score
+
+Alpha                            0.05
+Error Degrees of Freedom         15
+Error Mean Square                6.895833
+
+Level of          -----------S4_trusted_Brand----------
+S4_trusted_Brand      N         Mean      Std Dev
+
+BoostJuice           16      15.3125       2.6260
+FarmFresh             1      15.0000       0.0000
+Tropicana             1      16.0000       0.0000
+VSoy                  1      17.0000       0.0000
+Yeos                  1      18.0000       0.0000
+
+Comparisons significant at the 0.05 level are indicated by ***.
+
+Comparison             Difference      Std Err  Significant
+------------------------------------------------------------
+BoostJuice - FarmFresh       0.3125       2.7068             
+BoostJuice - Tropicana      -0.6875       2.7068             
+BoostJuice - VSoy         -1.6875       2.7068             
+BoostJuice - Yeos         -2.6875       2.7068             
+FarmFresh - Tropicana      -1.0000       3.7137             
+FarmFresh - VSoy          -2.0000       3.7137             
+FarmFresh - Yeos          -3.0000       3.7137             
+Tropicana - VSoy          -1.0000       3.7137             
+Tropicana - Yeos          -2.0000       3.7137             
+VSoy - Yeos               -1.0000       3.7137             
+
+
+                                                  The MEANS Procedure
+
+                                      Analysis Variable : Price_Sensitivity_Score
+
+                                       N
+                 S4_trusted_Brand    Obs            Mean        Std Dev         Minimum         Maximum
+                 --------------------------------------------------------------------------------------
+                 BoostJuice           16      15.3125000      2.6259919      10.0000000      20.0000000
+                 FarmFresh             1      15.0000000              .      15.0000000      15.0000000
+                 Tropicana             1      16.0000000              .      16.0000000      16.0000000
+                 VSoy                  1      17.0000000              .      17.0000000      17.0000000
+                 Yeos                  1      18.0000000              .      18.0000000      18.0000000
+                 --------------------------------------------------------------------------------------
+

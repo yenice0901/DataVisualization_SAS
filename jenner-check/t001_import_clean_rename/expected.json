@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-07-13T04:30:00Z",
+  "_captured_run_id": "r_770f70b6406c45fbb3e80a0acf6ab844",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC CONTENTS completed: 15 observations, 43 variables",
+    "NOTE: PROC PRINT completed: 5 observations printed, 43 variables",
+    "NOTE: Wrote cleaned_data (15 rows, 39 columns).",
+    "NOTE: PROC PRINT completed: 10 observations printed, 39 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR", "not found"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

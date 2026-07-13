@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-07-13T04:55:00Z",
+  "_captured_run_id": "r_c7ef1cf2942f447a8f6c008f5b4375d3",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote numeric_cleaned_data (20 rows, 10 columns).",
+    "NOTE: Wrote transformed_data (20 rows, 12 columns).",
+    "NOTE: PROC ANOVA: 20 observations, 1 effects analyzed",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

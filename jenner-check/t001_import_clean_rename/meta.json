@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_import_clean_rename",
+  "source_file": "DataVisualizationAssignment.sas",
+  "source_blob_sha": "065ff29b320380773aea7e2264c82ae8b3689d4d",
+  "source_commit": "6abb6856ba116833b093a7c9a88acbbb64e791f7",
+  "notes": "First stage of the survey-analysis pipeline (lines 1-61 of the original script, unmodified): PROC IMPORT of the HBP survey CSV, PROC CONTENTS/PRINT, the 18-column PROC DATASETS RENAME block, and the DATA cleaned_data cleaning step (missing-value handling, S2_features array normalization). The hardcoded PROC IMPORT DATAFILE= path was swapped for a small inline DATALINES block (15 real survey rows sampled from the repo's own HBP_Responses.csv, email addresses replaced with synthetic placeholders) materialized to a temp fileref; headers were pre-truncated to the same <=32-character strings the script's own RENAME literals already target, since SAS variable names cap at 32 characters and PROC IMPORT header-derived names inherit that limit. No PROC/DATA-step logic was changed."
+}
